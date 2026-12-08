@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme inline {
+  --color-navy: #0A0E12; --color-gold: #FBB501; --color-cream: #FEF8EB;
+  --color-footer: #12191F; --color-accent-orange: #FAA212; --color-whatsapp: #25D366;
+  --font-sans: var(--f-sans), sans-serif; --font-serif: var(--f-serif), serif;
+}
+@layer base { body { @apply bg-white font-sans text-navy; } h1,h2,h3 { @apply font-serif font-bold; } :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; } }
+@utility wrap { @apply mx-auto w-full max-w-6xl px-5; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-6 py-3 text-sm font-bold text-navy hover:brightness-95; }
+@utility field { @apply w-full rounded-lg border border-navy/20 bg-white px-4 py-3 text-navy; }
